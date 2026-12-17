@@ -88,7 +88,7 @@ This repository tracks governance and Integrator activation evidence only for th
 4. Activation receipt.
 5. Gate registry entry bound to the activated Integrator passport ID.
 
-Executable MCP code for Amazon UAE is out of scope for this repository and must remain in `saifsoub/PersonalEmpire/packages/service-mcps` (tracked by [PersonalEmpire issue #4](https://github.com/saifsoub/PersonalEmpire/issues/4)). This is a governance record, not proof that live account access or activation has completed.
+Executable MCP code for Amazon UAE is out of scope for this repository and must remain in `s-os-agency/PersonalEmpire/packages/service-mcps` (tracked by [PersonalEmpire issue #4](https://github.com/s-os-agency/PersonalEmpire/issues/4)). This is a governance record, not proof that live account access or activation has completed.
 
 ## Connector construction: Binance
 

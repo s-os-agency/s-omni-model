@@ -9,13 +9,13 @@
   "generated_at": "2026-08-30T00:00:00Z",
   "non_production_records_observed": {
     "mock_passports": 9,
-    "source": "saifsoub/s-agent-passport:client/src/lib/mockRegistry.ts",
+    "source": "s-os-agency/s-agent-passport:client/src/lib/mockRegistry.ts",
     "treatment": "excluded"
   },
   "pending_passport_intakes": [
     {
       "evidence_refs": [
-        "saifsoub/agents:aria/SYSTEM.md"
+        "s-os-agency/agents:aria/SYSTEM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-001",
       "missing_for_activation": [
@@ -40,7 +40,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/documentation-architect/README.md"
+        "s-os-agency/agents:documentation/workers/documentation-architect/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-002",
       "missing_for_activation": [
@@ -65,7 +65,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/documentation-editor/README.md"
+        "s-os-agency/agents:documentation/workers/documentation-editor/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-003",
       "missing_for_activation": [
@@ -90,7 +90,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/documentation-publisher/README.md"
+        "s-os-agency/agents:documentation/workers/documentation-publisher/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-004",
       "missing_for_activation": [
@@ -115,7 +115,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/documentation-qa/README.md"
+        "s-os-agency/agents:documentation/workers/documentation-qa/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-005",
       "missing_for_activation": [
@@ -140,7 +140,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/knowledge-curator/README.md"
+        "s-os-agency/agents:documentation/workers/knowledge-curator/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-006",
       "missing_for_activation": [
@@ -165,7 +165,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/notion-systems-specialist/README.md"
+        "s-os-agency/agents:documentation/workers/notion-systems-specialist/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-007",
       "missing_for_activation": [
@@ -190,7 +190,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:documentation/workers/style-guardian/README.md"
+        "s-os-agency/agents:documentation/workers/style-guardian/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-008",
       "missing_for_activation": [
@@ -215,8 +215,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-009",
       "missing_for_activation": [
@@ -241,8 +241,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-010",
       "missing_for_activation": [
@@ -267,8 +267,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-011",
       "missing_for_activation": [
@@ -293,8 +293,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-012",
       "missing_for_activation": [
@@ -319,8 +319,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-013",
       "missing_for_activation": [
@@ -345,8 +345,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-014",
       "missing_for_activation": [
@@ -371,8 +371,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-015",
       "missing_for_activation": [
@@ -397,8 +397,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-016",
       "missing_for_activation": [
@@ -423,8 +423,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-017",
       "missing_for_activation": [
@@ -449,8 +449,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/agents:teams/squad/team.json",
-        "saifsoub/agents:teams/squad/TEAM.md"
+        "s-os-agency/agents:teams/squad/team.json",
+        "s-os-agency/agents:teams/squad/TEAM.md"
       ],
       "intake_id": "GH-AUDIT-20260830-018",
       "missing_for_activation": [
@@ -475,7 +475,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-019",
       "missing_for_activation": [
@@ -500,7 +500,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-020",
       "missing_for_activation": [
@@ -525,7 +525,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-021",
       "missing_for_activation": [
@@ -550,7 +550,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-022",
       "missing_for_activation": [
@@ -575,7 +575,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-023",
       "missing_for_activation": [
@@ -600,7 +600,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-024",
       "missing_for_activation": [
@@ -625,7 +625,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-025",
       "missing_for_activation": [
@@ -650,7 +650,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-026",
       "missing_for_activation": [
@@ -675,7 +675,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-cloudflare-workers:fleet/registry.json"
+        "s-os-agency/s-cloudflare-workers:fleet/registry.json"
       ],
       "intake_id": "GH-AUDIT-20260830-027",
       "missing_for_activation": [
@@ -700,7 +700,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/FTA-Future-Strategist-Agent:.github/agents/Future Strategist.agent.md"
+        "s-os-agency/FTA-Future-Strategist-Agent:.github/agents/Future Strategist.agent.md"
       ],
       "intake_id": "GH-AUDIT-20260830-028",
       "missing_for_activation": [
@@ -725,8 +725,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-agent-passport:agents/s-gatepass/agent.yaml",
-        "saifsoub/s-agent-passport:agents/s-gatepass/README.md"
+        "s-os-agency/s-agent-passport:agents/s-gatepass/agent.yaml",
+        "s-os-agency/s-agent-passport:agents/s-gatepass/README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-029",
       "missing_for_activation": [
@@ -751,7 +751,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/s-agent-passport:docs/S-INTEGRATOR-PASSPORT-POLICY.md"
+        "s-os-agency/s-agent-passport:docs/S-INTEGRATOR-PASSPORT-POLICY.md"
       ],
       "intake_id": "GH-AUDIT-20260830-030",
       "missing_for_activation": [
@@ -776,7 +776,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/AgentEmpire:lib/agents/definitions.ts"
+        "s-os-agency/AgentEmpire:lib/agents/definitions.ts"
       ],
       "intake_id": "GH-AUDIT-20260830-031",
       "missing_for_activation": [
@@ -801,8 +801,8 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/AgentEmpire:lib/agents/personas.ts",
-        "saifsoub/doneai-daros:src/orchestrator/sally.js"
+        "s-os-agency/AgentEmpire:lib/agents/personas.ts",
+        "s-os-agency/doneai-daros:src/orchestrator/sally.js"
       ],
       "intake_id": "GH-AUDIT-20260830-032",
       "missing_for_activation": [
@@ -827,7 +827,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/AgentEmpire:lib/agents/personas.ts"
+        "s-os-agency/AgentEmpire:lib/agents/personas.ts"
       ],
       "intake_id": "GH-AUDIT-20260830-033",
       "missing_for_activation": [
@@ -852,7 +852,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/AgentEmpire:lib/agents/personas.ts"
+        "s-os-agency/AgentEmpire:lib/agents/personas.ts"
       ],
       "intake_id": "GH-AUDIT-20260830-034",
       "missing_for_activation": [
@@ -877,7 +877,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/AgentEmpire:lib/agents/personas.ts"
+        "s-os-agency/AgentEmpire:lib/agents/personas.ts"
       ],
       "intake_id": "GH-AUDIT-20260830-035",
       "missing_for_activation": [
@@ -902,7 +902,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-036",
       "missing_for_activation": [
@@ -927,7 +927,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-037",
       "missing_for_activation": [
@@ -952,7 +952,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-038",
       "missing_for_activation": [
@@ -977,7 +977,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-039",
       "missing_for_activation": [
@@ -1002,7 +1002,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-040",
       "missing_for_activation": [
@@ -1027,7 +1027,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-041",
       "missing_for_activation": [
@@ -1052,7 +1052,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-042",
       "missing_for_activation": [
@@ -1077,7 +1077,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-043",
       "missing_for_activation": [
@@ -1102,7 +1102,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-044",
       "missing_for_activation": [
@@ -1127,7 +1127,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-045",
       "missing_for_activation": [
@@ -1152,7 +1152,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-046",
       "missing_for_activation": [
@@ -1177,7 +1177,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-047",
       "missing_for_activation": [
@@ -1202,7 +1202,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-048",
       "missing_for_activation": [
@@ -1227,7 +1227,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-049",
       "missing_for_activation": [
@@ -1252,7 +1252,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/doneai-daros:src/agents/registry.js"
+        "s-os-agency/doneai-daros:src/agents/registry.js"
       ],
       "intake_id": "GH-AUDIT-20260830-050",
       "missing_for_activation": [
@@ -1277,7 +1277,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/clawi-telegram-runtime:README.md"
+        "s-os-agency/clawi-telegram-runtime:README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-051",
       "missing_for_activation": [
@@ -1302,7 +1302,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/S-Claw-Full-Package:README.md"
+        "s-os-agency/S-Claw-Full-Package:README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-052",
       "missing_for_activation": [
@@ -1328,7 +1328,7 @@
     },
     {
       "evidence_refs": [
-        "saifsoub/the_movers:README.md"
+        "s-os-agency/the_movers:README.md"
       ],
       "intake_id": "GH-AUDIT-20260830-053",
       "missing_for_activation": [
@@ -1356,382 +1356,382 @@
   "repo_audit": [
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/trade",
+      "repository": "s-os-agency/trade",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/viral-connect-spark",
+      "repository": "s-os-agency/viral-connect-spark",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/smartpicks-trader",
+      "repository": "s-os-agency/smartpicks-trader",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/cozybrew-ai",
+      "repository": "s-os-agency/cozybrew-ai",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/future-tax-innovator",
+      "repository": "s-os-agency/future-tax-innovator",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/tiktok-automation-github",
+      "repository": "s-os-agency/tiktok-automation-github",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/docsite",
+      "repository": "s-os-agency/docsite",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/session-workflow-man",
+      "repository": "s-os-agency/session-workflow-man",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/ZARA",
+      "repository": "s-os-agency/ZARA",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/eco-qualify-assist",
+      "repository": "s-os-agency/eco-qualify-assist",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/binance-smart-trader",
+      "repository": "s-os-agency/binance-smart-trader",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/subdomain-nexus",
+      "repository": "s-os-agency/subdomain-nexus",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/ai-content-remaster",
+      "repository": "s-os-agency/ai-content-remaster",
       "visibility": "private"
     },
     {
       "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/AgentEmpire",
+      "repository": "s-os-agency/AgentEmpire",
       "visibility": "public"
     },
     {
       "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/SS-agentic-ai-factory",
+      "repository": "s-os-agency/SS-agentic-ai-factory",
       "visibility": "private"
     },
     {
       "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/PersonalEmpire",
+      "repository": "s-os-agency/PersonalEmpire",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/Actionplatform",
+      "repository": "s-os-agency/Actionplatform",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/template-master",
+      "repository": "s-os-agency/template-master",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/ajel-live-crisis-app",
+      "repository": "s-os-agency/ajel-live-crisis-app",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/tiktok-automation-github-579d7",
+      "repository": "s-os-agency/tiktok-automation-github-579d7",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/S-Studio",
+      "repository": "s-os-agency/S-Studio",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/paperclip",
+      "repository": "s-os-agency/paperclip",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/MoneyPrinterV2",
+      "repository": "s-os-agency/MoneyPrinterV2",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/Promptpusher",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/S-Claw-Full-Package",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/S-Craw",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/sos-deployment",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/S-OS",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/architect-render-ai",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/myFedd",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/APEX",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/apex-gateway",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/whatsapp-lead-skill-questionnaire",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/apex-swarm-unified",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/einnovate",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/teleg",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/telvip",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/digiocean",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/n8n",
+      "repository": "s-os-agency/Promptpusher",
       "visibility": "public"
     },
     {
       "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/clawi-telegram-runtime",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/TheShoppingCenter",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/doneai-daros",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/lovable-agent-command-center",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/lovable-sclaw-command",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/lovable-launchpad-hub",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/lovable-innogov",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/lovable-binance-smart-trader",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/lovable-viral-connect-spark",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/thebook",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/btc-autopilot-hub",
+      "repository": "s-os-agency/S-Claw-Full-Package",
       "visibility": "private"
     },
     {
       "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/agentflow",
+      "repository": "s-os-agency/S-Craw",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/task-agent-manager",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/agents",
+      "repository": "s-os-agency/sos-deployment",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/General-Requests",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/appsmith",
+      "repository": "s-os-agency/S-OS",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/S-Agency",
+      "repository": "s-os-agency/architect-render-ai",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/gradio",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/s-cloudflare-workers",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/Team_MB",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/s-agentic-university",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/s-agent-passport",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/s_agency_os",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/mini-wini-trade",
-      "visibility": "private"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/sagentic-university",
-      "visibility": "public"
-    },
-    {
-      "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/Codespace-SRV1",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/llm-council",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/FTA-Future-Strategist-Agent",
-      "visibility": "private"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/the_movers",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/yamel-interactive-avatar",
+      "repository": "s-os-agency/myFedd",
       "visibility": "public"
     },
     {
       "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/S-PM",
+      "repository": "s-os-agency/APEX",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/apex-gateway",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/whatsapp-lead-skill-questionnaire",
       "visibility": "private"
     },
     {
       "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/s_innovation_system",
+      "repository": "s-os-agency/apex-swarm-unified",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/openai-chatkit-starter-app",
-      "visibility": "public"
-    },
-    {
-      "classification": "agent_like_but_insufficient_identity_evidence",
-      "repository": "saifsoub/orbitos-saas",
+      "repository": "s-os-agency/einnovate",
       "visibility": "private"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/rust",
+      "repository": "s-os-agency/teleg",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/telvip",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/digiocean",
       "visibility": "public"
     },
     {
       "classification": "repository_or_platform_no_passport",
-      "repository": "saifsoub/s-agency-command-center",
+      "repository": "s-os-agency/n8n",
       "visibility": "public"
     },
     {
       "classification": "agent_subjects_recorded_separately",
-      "repository": "saifsoub/agents-s",
+      "repository": "s-os-agency/clawi-telegram-runtime",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/TheShoppingCenter",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/doneai-daros",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/lovable-agent-command-center",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/lovable-sclaw-command",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/lovable-launchpad-hub",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/lovable-innogov",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/lovable-binance-smart-trader",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/lovable-viral-connect-spark",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/thebook",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/btc-autopilot-hub",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/agentflow",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/task-agent-manager",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/agents",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/General-Requests",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/appsmith",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/S-Agency",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/gradio",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/s-cloudflare-workers",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/Team_MB",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/s-agentic-university",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/s-agent-passport",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/s_agency_os",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/mini-wini-trade",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/sagentic-university",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/Codespace-SRV1",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/llm-council",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/FTA-Future-Strategist-Agent",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/the_movers",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/yamel-interactive-avatar",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/S-PM",
+      "visibility": "private"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/s_innovation_system",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/openai-chatkit-starter-app",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_like_but_insufficient_identity_evidence",
+      "repository": "s-os-agency/orbitos-saas",
+      "visibility": "private"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/rust",
+      "visibility": "public"
+    },
+    {
+      "classification": "repository_or_platform_no_passport",
+      "repository": "s-os-agency/s-agency-command-center",
+      "visibility": "public"
+    },
+    {
+      "classification": "agent_subjects_recorded_separately",
+      "repository": "s-os-agency/agents-s",
       "visibility": "private"
     }
   ],
