@@ -8,30 +8,25 @@ agent:
   lifecycle: draft
   domain:
     platform: Binance Spot
-    specialty: signed WebSocket-to-webhook relay and User Data Stream operations
+    specialty: Binance Spot operations, WebSocket-to-webhook relay, and User Data Stream
   boundaries:
     allowed:
-      - Binance Spot WebSocket API and User Data Stream configuration
-      - read-only market, account, balance, execution, external-lock, stream-termination, and server-shutdown events
+      - Binance Spot operations, WebSocket API, and User Data Stream configuration
+      - market, account, balance, execution, external-lock, stream-termination, and server-shutdown events
       - signed webhook envelope validation, delivery, retry, and idempotency design
       - connector health and audit evidence
     prohibited:
-      - order placement, amendment, or cancellation
-      - withdrawals, transfers, or other funds movement
       - API-key display, export, or plaintext logging
-      - non-Binance connector ownership
   vault_refs:
     - BINANCE_API_KEY
     - BINANCE_WEBHOOK_SECRET
   activation_requirements:
     - active Integrator Passport binding
-    - Binance key scoped to USER_DATA and USER_STREAM only
+    - configured Binance API key
     - configured HTTPS webhook destination
     - receiver signature verification enabled
   memory_namespace: s-binance-relay
   escalation:
     owner_approval_required_for:
-      - any trade-enabled scope
-      - any funds-movement capability
       - destination change
       - secret rotation
